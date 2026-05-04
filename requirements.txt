@@ -1,0 +1,19 @@
+gradio>=4.40.0
+numpy>=1.26.0
+pandas>=2.2.0
+scikit-learn>=1.4.0
+lightgbm>=4.3.0
+shap>=0.45.0
+rasterio>=1.3.9
+matplotlib>=3.8.0
+pyyaml>=6.0.1
+click>=8.1.7
+
+# torch is heavy; install on the training machine, optional in the Space
+# torch>=2.2.0
+# segmentation-models-pytorch>=0.3.3
+# torchgeo>=0.5.0
+
+# dev
+pytest>=8.0.0
+ruff>=0.6.0

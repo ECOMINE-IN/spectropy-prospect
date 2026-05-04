@@ -1,0 +1,28 @@
+# Baseline LightGBM training config — Week 7
+
+aoi: marlagalla
+
+features:
+  - sentinel2_b2
+  - sentinel2_b3
+  - sentinel2_b4
+  - sentinel2_b8
+  - sentinel2_b11
+  - sentinel2_b12
+  - aster_argillic_ratio
+  - aster_ferric_iron_ratio
+  - prisma_nmf_endmember_0
+  - prisma_nmf_endmember_1
+  - prisma_nmf_endmember_2
+  - magnetic_rtp
+  - magnetic_1vd
+  - dem_elevation
+  - dem_slope
+
+positives_geojson: gs://spectropy-mvp/marlagalla/gsi_li_occurrences.geojson
+negatives_strategy: random_outside_buffer_5km
+
+train:
+  num_boost_round: 500
+  early_stopping_rounds: 50
+  random_state: 42
